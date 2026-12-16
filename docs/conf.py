@@ -10,6 +10,7 @@
 project = 'HDRi Maker'
 
 import os, sys
+from datetime import date
 
 sys.path.insert(0, os.path.abspath('../..'))
 
@@ -18,7 +19,7 @@ sys.path.append(os.path.relpath(os.path.dirname(__file__)))
 
 
 # Use functions to set dynamic metadata during Sphinx build (no try/except per project rules)
-copyright = '2025, Andrea Donati (Andrew_D)'
+copyright = f'{date.today().year}, Extreme Addons - VAT: IT03746390123'
 author = 'Andrea Donati (Andrew_D)'
 release = "3.1.101"
 

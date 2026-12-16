@@ -8,7 +8,9 @@
     <option name="selectedProviderName" value="Ollama" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="334bbdb4-e51c-43b4-b485-adf0925f8131" name="Changes" comment="Update BlenderMarket as Superhive" />
+    <list default="true" id="334bbdb4-e51c-43b4-b485-adf0925f8131" name="Changes" comment="Aggiornamento a 3.1.103">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -583,7 +585,7 @@
       <option name="project" value="LOCAL" />
       <updated>1766044992944</updated>
     </task>
-    <option name="localTasksCounter" value="197" />
+    <option name="localTasksCounter" value="198" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -607,7 +609,8 @@
     <MESSAGE value="Nuova installazione Extension tutorial video nuovi" />
     <MESSAGE value="Update to 3.1.102" />
     <MESSAGE value="Update BlenderMarket as Superhive" />
-    <option name="LAST_COMMIT_MESSAGE" value="Update BlenderMarket as Superhive" />
+    <MESSAGE value="Aggiornamento a 3.1.103" />
+    <option name="LAST_COMMIT_MESSAGE" value="Aggiornamento a 3.1.103" />
   </component>
   <component name="github-copilot-workspace">
     <instructionFileLocations>
