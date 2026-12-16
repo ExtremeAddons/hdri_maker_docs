@@ -8,7 +8,29 @@
     <option name="selectedProviderName" value="Ollama" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="334bbdb4-e51c-43b4-b485-adf0925f8131" name="Changes" comment="Youtube ora sta fuori dalla docs" />
+    <list default="true" id="334bbdb4-e51c-43b4-b485-adf0925f8131" name="Changes" comment="Youtube ora sta fuori dalla docs">
+      <change beforePath="$PROJECT_DIR$/docs/_build/html/.doctrees/environment.pickle" beforeDir="false" afterPath="$PROJECT_DIR$/docs/_build/html/.doctrees/environment.pickle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/_build/html/bugreport_info.html" beforeDir="false" afterPath="$PROJECT_DIR$/docs/_build/html/bugreport_info.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/_build/html/dome_projection_panel.html" beforeDir="false" afterPath="$PROJECT_DIR$/docs/_build/html/dome_projection_panel.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/_build/html/faqs.html" beforeDir="false" afterPath="$PROJECT_DIR$/docs/_build/html/faqs.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/_build/html/genindex.html" beforeDir="false" afterPath="$PROJECT_DIR$/docs/_build/html/genindex.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/_build/html/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/docs/_build/html/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/_build/html/installation.html" beforeDir="false" afterPath="$PROJECT_DIR$/docs/_build/html/installation.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/_build/html/library_manager_panel.html" beforeDir="false" afterPath="$PROJECT_DIR$/docs/_build/html/library_manager_panel.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/_build/html/lights_panel.html" beforeDir="false" afterPath="$PROJECT_DIR$/docs/_build/html/lights_panel.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/_build/html/objects.inv" beforeDir="false" afterPath="$PROJECT_DIR$/docs/_build/html/objects.inv" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/_build/html/preferences.html" beforeDir="false" afterPath="$PROJECT_DIR$/docs/_build/html/preferences.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/_build/html/python.html" beforeDir="false" afterPath="$PROJECT_DIR$/docs/_build/html/python.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/_build/html/save_panel.html" beforeDir="false" afterPath="$PROJECT_DIR$/docs/_build/html/save_panel.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/_build/html/search.html" beforeDir="false" afterPath="$PROJECT_DIR$/docs/_build/html/search.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/_build/html/searchindex.js" beforeDir="false" afterPath="$PROJECT_DIR$/docs/_build/html/searchindex.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/_build/html/shadow_catcher.html" beforeDir="false" afterPath="$PROJECT_DIR$/docs/_build/html/shadow_catcher.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/_build/html/troubleshooting.html" beforeDir="false" afterPath="$PROJECT_DIR$/docs/_build/html/troubleshooting.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/_build/html/updates_log.html" beforeDir="false" afterPath="$PROJECT_DIR$/docs/_build/html/updates_log.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/_build/html/video_tutorials.html" beforeDir="false" afterPath="$PROJECT_DIR$/docs/_build/html/video_tutorials.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/_build/html/volumetric_panel.html" beforeDir="false" afterPath="$PROJECT_DIR$/docs/_build/html/volumetric_panel.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/_build/html/world_panel.html" beforeDir="false" afterPath="$PROJECT_DIR$/docs/_build/html/world_panel.html" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -46,7 +68,7 @@
     </selectedModels>
   </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="632" />
+    <option name="cachedIndexableFilesCount" value="673" />
   </component>
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
