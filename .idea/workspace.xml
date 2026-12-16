@@ -8,10 +8,7 @@
     <option name="selectedProviderName" value="Ollama" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="334bbdb4-e51c-43b4-b485-adf0925f8131" name="Changes" comment="Copyright + VAT">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/docs/conf.py" beforeDir="false" afterPath="$PROJECT_DIR$/docs/conf.py" afterDir="false" />
-    </list>
+    <list default="true" id="334bbdb4-e51c-43b4-b485-adf0925f8131" name="Changes" comment="Youtube ora sta fuori dalla docs" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -586,7 +583,7 @@
       <option name="project" value="LOCAL" />
       <updated>1766044992944</updated>
     </task>
-    <option name="localTasksCounter" value="201" />
+    <option name="localTasksCounter" value="204" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -612,7 +609,9 @@
     <MESSAGE value="Update BlenderMarket as Superhive" />
     <MESSAGE value="Aggiornamento a 3.1.103" />
     <MESSAGE value="Copyright + VAT" />
-    <option name="LAST_COMMIT_MESSAGE" value="Copyright + VAT" />
+    <MESSAGE value="Replace Youtube iframe for GDPR, implementazione di anteprime cliccabili" />
+    <MESSAGE value="Youtube ora sta fuori dalla docs" />
+    <option name="LAST_COMMIT_MESSAGE" value="Youtube ora sta fuori dalla docs" />
   </component>
   <component name="github-copilot-workspace">
     <instructionFileLocations>
