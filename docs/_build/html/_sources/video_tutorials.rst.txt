@@ -40,9 +40,7 @@ Method A: SuperHive (Blender 4.2+)
 
         .. raw:: html
 
-            <iframe width="560" height="315" src="https://www.youtube.com/embed/iCOzHY0oQFg?si=xkJy3ZK_p-bnqW9T"
-            title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media;
-            gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+            <a href="https://www.youtube.com/watch?v=iCOzHY0oQFg" target="_blank" rel="noopener noreferrer" title="YouTube video player" style="position:relative;display:inline-block;max-width:100%;width:560px;text-decoration:none;"><img src="_static/_images/youtube/iCOzHY0oQFg.jpg" alt="YouTube video player" style="display:block;width:100%;height:auto;border-radius:6px;"><span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:68px;height:48px;background:rgba(205,32,31,0.9);border-radius:12px;display:flex;align-items:center;justify-content:center;"><span style="width:0;height:0;border-style:solid;border-width:10px 0 10px 18px;border-color:transparent transparent transparent #ffffff;margin-left:3px;"></span></span></a>
 
 |
 
@@ -53,9 +51,7 @@ Method B: Manual Zip (Gumroad or others)
 
         .. raw:: html
 
-            <iframe width="560" height="315" src="https://www.youtube.com/embed/ActXR3EmUdI?si=XE6ulOYvuuuBbFdJ"
-            title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media;
-            gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+            <a href="https://www.youtube.com/watch?v=ActXR3EmUdI" target="_blank" rel="noopener noreferrer" title="YouTube video player" style="position:relative;display:inline-block;max-width:100%;width:560px;text-decoration:none;"><img src="_static/_images/youtube/ActXR3EmUdI.jpg" alt="YouTube video player" style="display:block;width:100%;height:auto;border-radius:6px;"><span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:68px;height:48px;background:rgba(205,32,31,0.9);border-radius:12px;display:flex;align-items:center;justify-content:center;"><span style="width:0;height:0;border-style:solid;border-width:10px 0 10px 18px;border-color:transparent transparent transparent #ffffff;margin-left:3px;"></span></span></a>
 
 |
 
@@ -75,9 +71,7 @@ system that allows you to update the libraries from version 2.0 to version 3.0.
 
 .. raw:: html
 
-        <iframe width="560" height="315" src="https://www.youtube.com/embed/eGVxiqmfXxs" title="YouTube video player"
-        frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture;
-        web-share" allowfullscreen></iframe>
+        <a href="https://www.youtube.com/watch?v=eGVxiqmfXxs" target="_blank" rel="noopener noreferrer" title="YouTube video player" style="position:relative;display:inline-block;max-width:100%;width:560px;text-decoration:none;"><img src="_static/_images/youtube/eGVxiqmfXxs.jpg" alt="YouTube video player" style="display:block;width:100%;height:auto;border-radius:6px;"><span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:68px;height:48px;background:rgba(205,32,31,0.9);border-radius:12px;display:flex;align-items:center;justify-content:center;"><span style="width:0;height:0;border-style:solid;border-width:10px 0 10px 18px;border-color:transparent transparent transparent #ffffff;margin-left:3px;"></span></span></a>
 
 
 ------------------------------------------------------------------------------------------------------------------------
@@ -94,9 +88,7 @@ This tutorial shows how to make an Asset Browser for HDRi Maker libraries.
 
 .. raw:: html
 
-        <iframe width="560" height="315" src="https://www.youtube.com/embed/3RwC5JV44XQ" title="YouTube video player"
-        frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture;
-        web-share" allowfullscreen></iframe>
+        <a href="https://www.youtube.com/watch?v=3RwC5JV44XQ" target="_blank" rel="noopener noreferrer" title="YouTube video player" style="position:relative;display:inline-block;max-width:100%;width:560px;text-decoration:none;"><img src="_static/_images/youtube/3RwC5JV44XQ.jpg" alt="YouTube video player" style="display:block;width:100%;height:auto;border-radius:6px;"><span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:68px;height:48px;background:rgba(205,32,31,0.9);border-radius:12px;display:flex;align-items:center;justify-content:center;"><span style="width:0;height:0;border-style:solid;border-width:10px 0 10px 18px;border-color:transparent transparent transparent #ffffff;margin-left:3px;"></span></span></a>
 
 
 
@@ -111,9 +103,7 @@ World manipulation
 
 .. raw:: html
 
-    <iframe width="560" height="315" src="https://www.youtube.com/embed/XahlJ597In8"
-    title="World manipulation" frameborder="0"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    <a href="https://www.youtube.com/watch?v=XahlJ597In8" target="_blank" rel="noopener noreferrer" title="World manipulation" style="position:relative;display:inline-block;max-width:100%;width:560px;text-decoration:none;"><img src="_static/_images/youtube/XahlJ597In8.jpg" alt="World manipulation" style="display:block;width:100%;height:auto;border-radius:6px;"><span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:68px;height:48px;background:rgba(205,32,31,0.9);border-radius:12px;display:flex;align-items:center;justify-content:center;"><span style="width:0;height:0;border-style:solid;border-width:10px 0 10px 18px;border-color:transparent transparent transparent #ffffff;margin-left:3px;"></span></span></a>
 
 
 ------------------------------------------------------------------------------------------------------------------------
@@ -129,9 +119,7 @@ Use solid colors as background
 
 .. raw:: html
 
-        <iframe width="560" height="315" src="https://www.youtube.com/embed/_wiMJClm_b0" title="YouTube video player"
-        frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture;
-        web-share" allowfullscreen></iframe>
+        <a href="https://www.youtube.com/watch?v=_wiMJClm_b0" target="_blank" rel="noopener noreferrer" title="YouTube video player" style="position:relative;display:inline-block;max-width:100%;width:560px;text-decoration:none;"><img src="_static/_images/youtube/_wiMJClm_b0.jpg" alt="YouTube video player" style="display:block;width:100%;height:auto;border-radius:6px;"><span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:68px;height:48px;background:rgba(205,32,31,0.9);border-radius:12px;display:flex;align-items:center;justify-content:center;"><span style="width:0;height:0;border-style:solid;border-width:10px 0 10px 18px;border-color:transparent transparent transparent #ffffff;margin-left:3px;"></span></span></a>
 
 
 ------------------------------------------------------------------------------------------------------------------------
@@ -145,9 +133,7 @@ Wrap Dome Ground
 
 .. raw:: html
 
-    <iframe width="560" height="315" src="https://www.youtube.com/embed/xeOitOuIZK8"
-    title="Wrap Dome Ground" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media;
-    gyroscope; picture-in-picture" allowfullscreen></iframe>
+    <a href="https://www.youtube.com/watch?v=xeOitOuIZK8" target="_blank" rel="noopener noreferrer" title="Wrap Dome Ground" style="position:relative;display:inline-block;max-width:100%;width:560px;text-decoration:none;"><img src="_static/_images/youtube/xeOitOuIZK8.jpg" alt="Wrap Dome Ground" style="display:block;width:100%;height:auto;border-radius:6px;"><span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:68px;height:48px;background:rgba(205,32,31,0.9);border-radius:12px;display:flex;align-items:center;justify-content:center;"><span style="width:0;height:0;border-style:solid;border-width:10px 0 10px 18px;border-color:transparent transparent transparent #ffffff;margin-left:3px;"></span></span></a>
 
 
 ------------------------------------------------------------------------------------------------------------------------
@@ -164,18 +150,14 @@ Custom Dome Projection
 
 .. raw:: html
 
-        <iframe width="560" height="315" src="https://www.youtube.com/embed/p9iwq_rUsVs" title="YouTube video player"
-        frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-        allowfullscreen></iframe>
+        <a href="https://www.youtube.com/watch?v=p9iwq_rUsVs" target="_blank" rel="noopener noreferrer" title="YouTube video player" style="position:relative;display:inline-block;max-width:100%;width:560px;text-decoration:none;"><img src="_static/_images/youtube/p9iwq_rUsVs.jpg" alt="YouTube video player" style="display:block;width:100%;height:auto;border-radius:6px;"><span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:68px;height:48px;background:rgba(205,32,31,0.9);border-radius:12px;display:flex;align-items:center;justify-content:center;"><span style="width:0;height:0;border-style:solid;border-width:10px 0 10px 18px;border-color:transparent transparent transparent #ffffff;margin-left:3px;"></span></span></a>
 
 
 **More complete tutorial**
 
 .. raw:: html
 
-        <iframe width="560" height="315" src="https://www.youtube.com/embed/xZ5Z_90T2lQ" title="YouTube video player"
-        frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture;
-        web-share" allowfullscreen></iframe>
+        <a href="https://www.youtube.com/watch?v=xZ5Z_90T2lQ" target="_blank" rel="noopener noreferrer" title="YouTube video player" style="position:relative;display:inline-block;max-width:100%;width:560px;text-decoration:none;"><img src="_static/_images/youtube/xZ5Z_90T2lQ.jpg" alt="YouTube video player" style="display:block;width:100%;height:auto;border-radius:6px;"><span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:68px;height:48px;background:rgba(205,32,31,0.9);border-radius:12px;display:flex;align-items:center;justify-content:center;"><span style="width:0;height:0;border-style:solid;border-width:10px 0 10px 18px;border-color:transparent transparent transparent #ffffff;margin-left:3px;"></span></span></a>
 
 
 ------------------------------------------------------------------------------------------------------------------------
@@ -187,9 +169,7 @@ Only from HDRi Maker version 3.0.118 or higher 👍
 
 .. raw:: html
 
-        <iframe width="560" height="315" src="https://www.youtube.com/embed/cj6CAFMdgYI?si=VJV7n-bxsefYAiX1"
-        title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media;
-        gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        <a href="https://www.youtube.com/watch?v=cj6CAFMdgYI" target="_blank" rel="noopener noreferrer" title="YouTube video player" style="position:relative;display:inline-block;max-width:100%;width:560px;text-decoration:none;"><img src="_static/_images/youtube/cj6CAFMdgYI.jpg" alt="YouTube video player" style="display:block;width:100%;height:auto;border-radius:6px;"><span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:68px;height:48px;background:rgba(205,32,31,0.9);border-radius:12px;display:flex;align-items:center;justify-content:center;"><span style="width:0;height:0;border-style:solid;border-width:10px 0 10px 18px;border-color:transparent transparent transparent #ffffff;margin-left:3px;"></span></span></a>
 
 
 ------------------------------------------------------------------------------------------------------------------------
@@ -203,9 +183,7 @@ Blur Tutorial
 
 .. raw:: html
 
-        <iframe width="560" height="315" src="https://www.youtube.com/embed/2xpez9oxfAs" title="YouTube video player"
-        frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture;
-        web-share" allowfullscreen></iframe>
+        <a href="https://www.youtube.com/watch?v=2xpez9oxfAs" target="_blank" rel="noopener noreferrer" title="YouTube video player" style="position:relative;display:inline-block;max-width:100%;width:560px;text-decoration:none;"><img src="_static/_images/youtube/2xpez9oxfAs.jpg" alt="YouTube video player" style="display:block;width:100%;height:auto;border-radius:6px;"><span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:68px;height:48px;background:rgba(205,32,31,0.9);border-radius:12px;display:flex;align-items:center;justify-content:center;"><span style="width:0;height:0;border-style:solid;border-width:10px 0 10px 18px;border-color:transparent transparent transparent #ffffff;margin-left:3px;"></span></span></a>
 
 
 ------------------------------------------------------------------------------------------------------------------------
@@ -219,9 +197,7 @@ Shadow Catcher
 
 .. raw:: html
 
-    <iframe width="560" height="315" src="https://www.youtube.com/embed/g39ZD10VLM4" title="Shadow Catcher"
-    frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope;
-    picture-in-picture" allowfullscreen></iframe>
+    <a href="https://www.youtube.com/watch?v=g39ZD10VLM4" target="_blank" rel="noopener noreferrer" title="Shadow Catcher" style="position:relative;display:inline-block;max-width:100%;width:560px;text-decoration:none;"><img src="_static/_images/youtube/g39ZD10VLM4.jpg" alt="Shadow Catcher" style="display:block;width:100%;height:auto;border-radius:6px;"><span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:68px;height:48px;background:rgba(205,32,31,0.9);border-radius:12px;display:flex;align-items:center;justify-content:center;"><span style="width:0;height:0;border-style:solid;border-width:10px 0 10px 18px;border-color:transparent transparent transparent #ffffff;margin-left:3px;"></span></span></a>
 
 ------------------------------------------------------------------------------------------------------------------------
 
@@ -234,9 +210,7 @@ Light Studio
 
 .. raw:: html
 
-    <iframe width="560" height="315" src="https://www.youtube.com/embed/mu5Isv4lHWE" title="YouTube video player"
-    frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture;
-    web-share" allowfullscreen></iframe>
+    <a href="https://www.youtube.com/watch?v=mu5Isv4lHWE" target="_blank" rel="noopener noreferrer" title="YouTube video player" style="position:relative;display:inline-block;max-width:100%;width:560px;text-decoration:none;"><img src="_static/_images/youtube/mu5Isv4lHWE.jpg" alt="YouTube video player" style="display:block;width:100%;height:auto;border-radius:6px;"><span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:68px;height:48px;background:rgba(205,32,31,0.9);border-radius:12px;display:flex;align-items:center;justify-content:center;"><span style="width:0;height:0;border-style:solid;border-width:10px 0 10px 18px;border-color:transparent transparent transparent #ffffff;margin-left:3px;"></span></span></a>
 
 
 
@@ -253,9 +227,7 @@ Adjust dome Projection
 
 .. raw:: html
 
-        <iframe width="560" height="315" src="https://www.youtube.com/embed/Ksl7Kt-CVOo" title="YouTube video player"
-        frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture;
-        web-share" allowfullscreen></iframe>
+        <a href="https://www.youtube.com/watch?v=Ksl7Kt-CVOo" target="_blank" rel="noopener noreferrer" title="YouTube video player" style="position:relative;display:inline-block;max-width:100%;width:560px;text-decoration:none;"><img src="_static/_images/youtube/Ksl7Kt-CVOo.jpg" alt="YouTube video player" style="display:block;width:100%;height:auto;border-radius:6px;"><span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:68px;height:48px;background:rgba(205,32,31,0.9);border-radius:12px;display:flex;align-items:center;justify-content:center;"><span style="width:0;height:0;border-style:solid;border-width:10px 0 10px 18px;border-color:transparent transparent transparent #ffffff;margin-left:3px;"></span></span></a>
 
 
 
@@ -270,9 +242,7 @@ Create HDR from scene
 
 .. raw:: html
 
-        <iframe width="560" height="315" src="https://www.youtube.com/embed/DOyv3pjhpQs" title="YouTube video player"
-        frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture;
-        web-share" allowfullscreen></iframe>
+        <a href="https://www.youtube.com/watch?v=DOyv3pjhpQs" target="_blank" rel="noopener noreferrer" title="YouTube video player" style="position:relative;display:inline-block;max-width:100%;width:560px;text-decoration:none;"><img src="_static/_images/youtube/DOyv3pjhpQs.jpg" alt="YouTube video player" style="display:block;width:100%;height:auto;border-radius:6px;"><span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:68px;height:48px;background:rgba(205,32,31,0.9);border-radius:12px;display:flex;align-items:center;justify-content:center;"><span style="width:0;height:0;border-style:solid;border-width:10px 0 10px 18px;border-color:transparent transparent transparent #ffffff;margin-left:3px;"></span></span></a>
 
 
 ------------------------------------------------------------------------------------------------------------------------
@@ -292,9 +262,7 @@ there is a World Background applied to the main scene of the file.blend, it will
 
 .. raw:: html
 
-        <iframe width="560" height="315" src="https://www.youtube.com/embed/YhkPwziFs_g" title="YouTube video player"
-        frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture;
-        web-share" allowfullscreen></iframe>
+        <a href="https://www.youtube.com/watch?v=YhkPwziFs_g" target="_blank" rel="noopener noreferrer" title="YouTube video player" style="position:relative;display:inline-block;max-width:100%;width:560px;text-decoration:none;"><img src="_static/_images/youtube/YhkPwziFs_g.jpg" alt="YouTube video player" style="display:block;width:100%;height:auto;border-radius:6px;"><span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:68px;height:48px;background:rgba(205,32,31,0.9);border-radius:12px;display:flex;align-items:center;justify-content:center;"><span style="width:0;height:0;border-style:solid;border-width:10px 0 10px 18px;border-color:transparent transparent transparent #ffffff;margin-left:3px;"></span></span></a>
 
 
 ------------------------------------------------------------------------------------------------------------------------
@@ -316,9 +284,7 @@ Fog (Volumetric)
 
 .. raw:: html
 
-    <iframe width="560" height="315" src="https://www.youtube.com/embed/ZeNX7wpT2qk" title="YouTube video player"
-    frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture;
-    web-share" allowfullscreen></iframe>
+    <a href="https://www.youtube.com/watch?v=ZeNX7wpT2qk" target="_blank" rel="noopener noreferrer" title="YouTube video player" style="position:relative;display:inline-block;max-width:100%;width:560px;text-decoration:none;"><img src="_static/_images/youtube/ZeNX7wpT2qk.jpg" alt="YouTube video player" style="display:block;width:100%;height:auto;border-radius:6px;"><span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:68px;height:48px;background:rgba(205,32,31,0.9);border-radius:12px;display:flex;align-items:center;justify-content:center;"><span style="width:0;height:0;border-style:solid;border-width:10px 0 10px 18px;border-color:transparent transparent transparent #ffffff;margin-left:3px;"></span></span></a>
 
 
 ------------------------------------------------------------------------------------------------------------------------
@@ -334,9 +300,7 @@ Walking into dome (Animation)
 
 .. raw:: html
 
-    <iframe width="560" height="315" src="https://www.youtube.com/embed/ri7JK2DDb-U" title="YouTube video player"
-    frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture;
-    web-share" allowfullscreen></iframe>
+    <a href="https://www.youtube.com/watch?v=ri7JK2DDb-U" target="_blank" rel="noopener noreferrer" title="YouTube video player" style="position:relative;display:inline-block;max-width:100%;width:560px;text-decoration:none;"><img src="_static/_images/youtube/ri7JK2DDb-U.jpg" alt="YouTube video player" style="display:block;width:100%;height:auto;border-radius:6px;"><span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:68px;height:48px;background:rgba(205,32,31,0.9);border-radius:12px;display:flex;align-items:center;justify-content:center;"><span style="width:0;height:0;border-style:solid;border-width:10px 0 10px 18px;border-color:transparent transparent transparent #ffffff;margin-left:3px;"></span></span></a>
 
 
 

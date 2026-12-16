@@ -44,9 +44,7 @@ This method is for users who purchased on SuperHive and use Blender 4.2 or later
 
         .. raw:: html
 
-            <iframe width="560" height="315" src="https://www.youtube.com/embed/iCOzHY0oQFg?si=xkJy3ZK_p-bnqW9T"
-            title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media;
-            gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+            <a href="https://www.youtube.com/watch?v=iCOzHY0oQFg" target="_blank" rel="noopener noreferrer" title="YouTube video player" style="position:relative;display:inline-block;max-width:100%;width:560px;text-decoration:none;"><img src="_static/_images/youtube/iCOzHY0oQFg.jpg" alt="YouTube video player" style="display:block;width:100%;height:auto;border-radius:6px;"><span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:68px;height:48px;background:rgba(205,32,31,0.9);border-radius:12px;display:flex;align-items:center;justify-content:center;"><span style="width:0;height:0;border-style:solid;border-width:10px 0 10px 18px;border-color:transparent transparent transparent #ffffff;margin-left:3px;"></span></span></a>
 
 |
 
@@ -118,9 +116,7 @@ This method is dedicated to those who purchased on Gumroad or prefer a manual in
 
         .. raw:: html
 
-            <iframe width="560" height="315" src="https://www.youtube.com/embed/ActXR3EmUdI?si=XE6ulOYvuuuBbFdJ"
-            title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media;
-            gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+            <a href="https://www.youtube.com/watch?v=ActXR3EmUdI" target="_blank" rel="noopener noreferrer" title="YouTube video player" style="position:relative;display:inline-block;max-width:100%;width:560px;text-decoration:none;"><img src="_static/_images/youtube/ActXR3EmUdI.jpg" alt="YouTube video player" style="display:block;width:100%;height:auto;border-radius:6px;"><span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:68px;height:48px;background:rgba(205,32,31,0.9);border-radius:12px;display:flex;align-items:center;justify-content:center;"><span style="width:0;height:0;border-style:solid;border-width:10px 0 10px 18px;border-color:transparent transparent transparent #ffffff;margin-left:3px;"></span></span></a>
 
 
 |
@@ -491,9 +487,7 @@ To create the asset browser, you must have installed the HDRi Maker libraries.
 
         .. raw:: html
 
-                <iframe width="560" height="315" src="https://www.youtube.com/embed/3RwC5JV44XQ" title="YouTube video player"
-                frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture;
-                web-share" allowfullscreen></iframe>
+                <a href="https://www.youtube.com/watch?v=3RwC5JV44XQ" target="_blank" rel="noopener noreferrer" title="YouTube video player" style="position:relative;display:inline-block;max-width:100%;width:560px;text-decoration:none;"><img src="_static/_images/youtube/3RwC5JV44XQ.jpg" alt="YouTube video player" style="display:block;width:100%;height:auto;border-radius:6px;"><span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:68px;height:48px;background:rgba(205,32,31,0.9);border-radius:12px;display:flex;align-items:center;justify-content:center;"><span style="width:0;height:0;border-style:solid;border-width:10px 0 10px 18px;border-color:transparent transparent transparent #ffffff;margin-left:3px;"></span></span></a>
 
 
 Steps
